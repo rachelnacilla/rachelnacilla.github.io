@@ -12,7 +12,7 @@ project:
   url: ""
   logo: "/assets/images/projects/sales-commissions/sales-commissions-medallion-architecture.jpeg"
   tech: "Data Management, Medallion Architecture, Data Warehousing"
-  year: "2016 - Present"
+  year: "2026"
 
 
 images:
