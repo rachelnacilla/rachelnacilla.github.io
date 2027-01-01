@@ -10,14 +10,14 @@ project:
   title: "Untangling & Redesigning the Sales Commissions Data Model"
   type: "Data Management"
   url: ""
-  logo: "/assets/images/projects/writing/medium_thumbnail.png"
+  logo: "/assets/images/projects/sales-commissions/sales-commissions-medallion-architecture.jpeg"
   tech: "Data Management, Medallion Architecture, Data Warehousing"
   year: "2016 - Present"
 
 
 images:
   - image:
-    url: "/assets/images/projects/sales-commissions/sales-commissions-medallion-architecture.svg"
+    url: "/assets/images/projects/sales-commissions/sales-commissions-medallion-architecture.jpeg"
     alt: "Sales Commissions Medallion Architecture"
   
 ---
