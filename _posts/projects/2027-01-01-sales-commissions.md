@@ -10,7 +10,7 @@ project:
   title: "Untangling & Redesigning the Sales Commissions Data Model"
   type: "Data Management"
   url: ""
-  logo: "/assets/images/projects/sales-commissions/sales-commissions-medallion-architecture.svg"
+  logo: "/assets/images/projects/sales-commissions/sales-commissions-thumbnail.svg"
   tech: "Data Management, Medallion Architecture, Data Warehousing"
   year: "2026"
 
@@ -21,7 +21,7 @@ images:
     alt: "Sales Commissions Medallion Architecture"
   
 ---
-<p>At a managed IT services company, sales commissions ran on a heavily customised legacy warehouse processes where years of ad-hoc patches, one-off rules and manual overrides had made the original model unrecognisable. Because the putput directly calculated pay sent to payroll, every ad-hoc exception carried real financial and trust risk.</p> 
+<p>At a managed IT services company, sales commissions ran on a heavily customised legacy warehouse processes where years of ad-hoc patches, one-off rules and manual overrides had made the original model unrecognisable. Because the output directly calculated pay sent to payroll, every ad-hoc exception carried real financial and trust risk.</p> 
 
 <p>I redesigned the underlying relational models to a <b>Medallion-architectured warehousing</b>, separating raw ingestion (Bronze) from business logic (Silver) and standardising the commission model (Gold) around clear counting grainsm effective dates and hierarchies.</p>
 
